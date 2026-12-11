@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">Archivos_Minas_Tirith</string>
+    <string name="app_name">Minas Tirith</string>
+    <string name="titulo">Archivos de Minas Tirith</string>
+    <string name="subtitulo">Consulta de exploradores</string>
+    <string name="hint_registro">Nº de registro (1 a 10)</string>
+    <string name="btn_consultar">Consultar Archivo</string>
+    <string name="desc_retrato">Retrato del explorador</string>
 </resources>
